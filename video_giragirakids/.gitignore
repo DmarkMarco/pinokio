@@ -1,0 +1,3 @@
+# Generated/rendered artifacts (kept out of Git to avoid large binaries)
+*.mp4
+tmp/
